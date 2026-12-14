@@ -24,4 +24,4 @@ This script requires ChromeDriver to control the Chrome browser.
 
 **Note**: The scripts assume ChromeDriver is accessible via PATH. If you get a "WebDriver not found" error, you may need to specify the path manually.
 
-I also keep a development log (DEVLOG.md) where I document my progress, problems, and insights across my projects.
+I also keep a development log ([DEVLOG.md](https://github.com/Alena-Stavrova/dev-log/blob/main/DEVLOG.md)) where I document my progress, problems, and insights across my projects.
